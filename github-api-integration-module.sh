@@ -1,7 +1,7 @@
 !/bin/bash
 ################################
 # Author: Deepthi
-# Version: v2
+# Version: v1
 #
 #
 #
